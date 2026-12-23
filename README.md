@@ -11,7 +11,7 @@ I work mostly with React, Next.js and TypeScript up front, and Node.js, .NET and
 |---|---|---|
 | Orderly Hub | Ordering system for a real business, with customer, employee and admin portals. Built AI-assisted, reviewed and tested by me | [Live](https://orderly-hub-rho.vercel.app/) |
 | Library Management System | .NET 8 Blazor Server app with PostgreSQL and 48 unit tests | [Code](https://github.com/thekaranjoshi/LibraryManagementSystem) |
-| Joshiji Namkeen | Sample website for a small food shop, shown under a made-up brand | [Live](https://thekaranjoshi.github.io/mehtaji-namkeen/) · [Code](https://github.com/thekaranjoshi/mehtaji-namkeen) |
+| Joshiji Namkeen | Sample website for a small food shop, shown under a made-up brand | [Live](https://thekaranjoshi.github.io/joshiji-namkeen/) · [Code](https://github.com/thekaranjoshi/joshiji-namkeen) |
 | EduKart | E-commerce app with shop and admin panels. My final-semester project (2021), originally built without AI | [Demo](https://thekaranjoshi.github.io/edukart/) · [Code](https://github.com/thekaranjoshi/edukart) |
 | Edumato | Restaurant finder and table booking. Course project from my Edureka internship (2020) | [Demo](https://thekaranjoshi.github.io/edumato/) · [Code](https://github.com/thekaranjoshi/edumato) |
 | Portfolio | Next.js, TypeScript and Tailwind CSS, exported as a static site | [Live](https://thekaranjoshi.github.io) · [Code](https://github.com/thekaranjoshi/thekaranjoshi.github.io) |
