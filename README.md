@@ -9,7 +9,7 @@ I work mostly with React, Next.js and TypeScript up front, and Node.js, .NET and
 
 | Project | What it is | Links |
 |---|---|---|
-| Orderly Hub | Ordering system for a real business, with customer, employee and admin portals. Built AI-assisted, reviewed and tested by me | [Live](https://orderly-hub-rho.vercel.app/) · [Code](https://github.com/thekaranjoshi/orderly-hub) |
+| Orderly Hub | Ordering system for a real business, with customer, employee and admin portals and automated tests. Built AI-assisted, reviewed and tested by me | [Live](https://orderly-hub-rho.vercel.app/) · [Code](https://github.com/thekaranjoshi/orderly-hub) |
 | Library Management System | .NET 8 Blazor Server app with PostgreSQL and 55 unit tests | [Live](https://library-management-demo-yzsj.onrender.com/) · [Code](https://github.com/thekaranjoshi/LibraryManagementSystem) |
 | Joshiji Namkeen | Sample website for a small food shop, shown under a made-up brand | [Live](https://thekaranjoshi.github.io/joshiji-namkeen/) · [Code](https://github.com/thekaranjoshi/joshiji-namkeen) |
 | KJ Computer Services | Sample website for a computer shop, in English and Gujarati, shown under a made-up brand | [Live](https://thekaranjoshi.github.io/kj-computer-services/) · [Code](https://github.com/thekaranjoshi/kj-computer-services) |
